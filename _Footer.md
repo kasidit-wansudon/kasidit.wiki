@@ -1,0 +1,1 @@
+[Repo](https://github.com/kasidit-wansudon/kasidit) • [Changelog](https://github.com/kasidit-wansudon/kasidit/blob/main/CHANGELOG.md) • [Issues](https://github.com/kasidit-wansudon/kasidit/issues) • MIT • © Kasidit Wansudon
