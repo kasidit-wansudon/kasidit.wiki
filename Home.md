@@ -13,6 +13,15 @@ Kasidit is a Claude Code plugin that makes AI coding grounded instead of halluci
 - [[Model Tiers]] — what changes on Opus vs Sonnet vs Haiku.
 - [[FAQ]] — common questions.
 
+## Explore
+
+- [[Master-Orchestrator]] — the main agent delegates all strong work
+- [[Gravity-Pattern]] — two-tier knowledge (hub + project)
+- [[Checklists]] — audit by mechanical list
+- [[Multi-Agent-Orchestration]] — fan-out dispatch
+- [[Model-Tiers]] — Opus/Sonnet/Haiku rules diverge
+- [[Commands]] — 15 `/kasi-*` commands, each with its own page
+
 ## Version history
 
 Deep per-release notes, in descending order:
