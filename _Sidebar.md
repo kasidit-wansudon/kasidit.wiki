@@ -7,6 +7,8 @@
 **Core**
 
 - [[Commands]]
+- [[Kasi-Mode]] 🔥 **v0.10**
+- [[Backend-Hooks]] 🔥 **v0.10**
 - [[Model Tiers]]
 - [[Gravity Pattern]]
 - [[Multi-Agent-Orchestration]]
