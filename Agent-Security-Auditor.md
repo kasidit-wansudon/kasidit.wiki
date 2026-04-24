@@ -1,5 +1,9 @@
 # Agent: security-auditor
 
+> ⚠️ **Deprecated in v0.10.** Merged into [[Agent-Audit-Specialist]]. Invoke as `audit-specialist --focus=security <target>` instead. This file kept for name resolution only; removed in v0.11. No automatic mapping — invoke explicitly.
+
+---
+
 > OWASP / CVE / auth-boundary focused scanner. One file per invocation. Reports raw findings only.
 
 ## When to invoke

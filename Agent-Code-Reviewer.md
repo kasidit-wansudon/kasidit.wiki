@@ -1,5 +1,9 @@
 # Agent: code-reviewer
 
+> ⚠️ **Deprecated in v0.10.** Merged into [[Agent-Audit-Specialist]]. Invoke as `audit-specialist --focus=quality <target>` instead. This file kept for name resolution only; removed in v0.11. No automatic mapping — invoke explicitly.
+
+---
+
 > Multi-dimensional code review with quality gates — correctness, readability, architecture, security, performance.
 
 ## When to invoke

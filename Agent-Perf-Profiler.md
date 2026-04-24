@@ -1,5 +1,9 @@
 # Agent: perf-profiler
 
+> ⚠️ **Deprecated in v0.10.** Merged into [[Agent-Audit-Specialist]]. Invoke as `audit-specialist --focus=perf <target>` instead. This file kept for name resolution only; removed in v0.11. No automatic mapping — invoke explicitly.
+
+---
+
 > Measure first, rank by impact × confidence, top 5 only. Does not optimize.
 
 ## When to invoke

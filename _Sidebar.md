@@ -54,13 +54,17 @@
 
 **Agents**
 
-- [[Agent-Bug-Hunter]]
 - [[Agent-Architect-Planner]]
-- [[Agent-Code-Reviewer]]
+- [[Agent-Audit-Specialist]] 🔥 **v0.10**
+- [[Agent-Bug-Hunter]]
 - [[Agent-Deep-Researcher]]
 - [[Agent-Legacy-Specialist]]
 - [[Agent-Migration-Specialist]]
-- [[Agent-Perf-Profiler]]
 - [[Agent-Refactor-Surgeon]]
-- [[Agent-Security-Auditor]]
 - [[Agent-Test-Writer]]
+
+**Deprecated v0.10** (stubs → `audit-specialist --focus=...`, removed in v0.11)
+
+- [[Agent-Code-Reviewer]] → `--focus=quality`
+- [[Agent-Security-Auditor]] → `--focus=security`
+- [[Agent-Perf-Profiler]] → `--focus=perf`
