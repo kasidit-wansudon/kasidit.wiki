@@ -3,6 +3,7 @@
 - [[Home]]
 - [[Installation]]
 - [[Getting Started]]
+- [[Discussions]] 💬
 
 **Core**
 
@@ -19,7 +20,7 @@
 **Version History**
 
 - [[Version History]] — overview
-- [[v0.10]] — Mode + Backend Hooks 🔥
+- [[v0.10.0]] — Mode + Backend Hooks 🔥
 - [[v0.9.2]] — Gravity
 - [[v0.9.1]] — Master Orchestrator
 - [[v0.9.0]] — Claude Design
