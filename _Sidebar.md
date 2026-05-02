@@ -20,6 +20,7 @@
 **Version History**
 
 - [[Version History]] — overview
+- [[v0.13.0]] — thClaws (Consolidated) 🦞
 - [[v0.12.0]] — thClaws Runtime Support 🦞
 - [[v0.11.0]] — Backend + Bridge + Runbook 🚀
 - [[v0.10.0]] — Mode + Backend Hooks
