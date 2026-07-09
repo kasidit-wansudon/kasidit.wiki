@@ -8,8 +8,8 @@
 **Core**
 
 - [[Commands]]
-- [[Kasi-Mode]] 🔥 **v0.10**
-- [[Backend-Hooks]] 🔥 **v0.10**
+- [[Kasi-Mode]]
+- [[Backend-Hooks]]
 - [[Model Tiers]]
 - [[Gravity Pattern]]
 - [[Multi-Agent-Orchestration]]
@@ -20,6 +20,9 @@
 **Version History**
 
 - [[Version History]] — overview
+- [[v0.16.0]] — Deploy Split 🔥 **latest**
+- [[v0.15.0]] — Team Mode
+- [[v0.14.0]] — MAST-Evidence Dispatch Hardening
 - [[v0.13.0]] — thClaws (Consolidated) 🦞
 - [[v0.12.0]] — thClaws Runtime Support 🦞
 - [[v0.11.0]] — Backend + Bridge + Runbook 🚀
@@ -50,6 +53,7 @@
 - [[Kasi-Ui]]
 - [[Kasi-Cascade]]
 - [[Kasi-Multi]]
+- [[Kasi-Team]] 🔥 **v0.15**
 - [[Kasi-Scaffold]]
 - [[Kasi-Docs]]
 - [[Kasi-Status]]
@@ -59,10 +63,24 @@
 - [[Kasi-Search]]
 - [[Kasi-Wiki-Sync]]
 
+**Backend & DevOps** (v0.11)
+
+- [[Kasi-Backend]]
+- [[Kasi-Graph]]
+- [[Kasi-Struc]]
+- [[Kasi-Devopt]]
+- [[Kasi-Acknowledge]]
+- [[Kasi-Knowledge-List]]
+
+**Deploy** (v0.16)
+
+- [[Kasi-Deploy]] 🔥 **executes for real**
+- [[Kasi-Review-Deploy]] — read-only
+
 **Agents**
 
 - [[Agent-Architect-Planner]]
-- [[Agent-Audit-Specialist]] 🔥 **v0.10**
+- [[Agent-Audit-Specialist]]
 - [[Agent-Bug-Hunter]]
 - [[Agent-Deep-Researcher]]
 - [[Agent-Legacy-Specialist]]
@@ -70,7 +88,7 @@
 - [[Agent-Refactor-Surgeon]]
 - [[Agent-Test-Writer]]
 
-**Deprecated v0.10** (stubs → `audit-specialist --focus=...`, removed in v0.11)
+**Deprecated stubs** (name-resolution only → `audit-specialist --focus=...`, kept indefinitely)
 
 - [[Agent-Code-Reviewer]] → `--focus=quality`
 - [[Agent-Security-Auditor]] → `--focus=security`
